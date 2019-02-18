@@ -1,5 +1,5 @@
 ###ROS Topics
-The table below gives an overview of the ROS topics published by the core FlightGoggles Simulation Framework ROS nodes.
+The list below gives an overview of the ROS topics published by the core FlightGoggles Simulation Framework ROS nodes.
 
 `/bounding_box_camera/RGB`
 *Message Type*: []()
