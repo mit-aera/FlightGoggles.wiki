@@ -1,4 +1,4 @@
-###Default Controls
+### Default Controls
 
 For human teleoperation, a Logitech F310 controller or normal QWERTY keyboard can be used. Any of the two methods can 
 be used using the following roslaunch command:

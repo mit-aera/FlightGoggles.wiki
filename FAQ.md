@@ -1,4 +1,4 @@
-###FAQ
+### FAQ
 
 **Q. What is the co-ordinate system of the drone?**  
 The simulated drone uses a X-Forward, Y-Left and Z-Up or NWU system of reference. 
