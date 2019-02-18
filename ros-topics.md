@@ -70,8 +70,8 @@ The list below gives an overview of the ROS topics published by the core FlightG
 *Description*:
 
 `/initialpose`
-*Message Type*: []()
-*Description*:
+*Message Type*: [geometry_msgs/Pose](https://docs.ros.org/kinetic/api/geometry_msgs/html/msg/Pose.html)
+*Description*: Initial pose at which the dynamics simulation is started, and to which it returns after a reset.
 
 `/move_base_simple/goal`
 *Message Type*: []()
@@ -146,25 +146,25 @@ The list below gives an overview of the ROS topics published by the core FlightG
 *Description*:
 
 `/uav/collision`
-*Message Type*: []()
-*Description*:
+*Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)
+*Description*: Publication on this topic indicates the vehicle is in collision and will reset the dynamics state.
 
 `/uav/input/land`
-*Message Type*: []()
-*Description*:
+*Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)
+*Description*: Not implemented
 
 `/uav/input/rateThrust`
-*Message Type*: []()
-*Description*:
+*Message Type*: [mav_msgs/RateThrust](https://docs.ros.org/kinetic/api/mav_msgs/html/msg/RateThrust.html)
+*Description*: Angular rate and thrust commands for the low-level PID controller. Roll-, pitch-, yaw-rate around body axes, and total (collective) thrust. Only the z-component of the thrust vector is used. 
 
 `/uav/input/reset`
-*Message Type*: []()
-*Description*:
+*Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)
+*Description*: Not implemented
 
 `/uav/input/takeoff`
-*Message Type*: []()
-*Description*:
+*Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)
+*Description*: Not implemented
 
 `/uav/sensors/imu`
-*Message Type*: [sensor_msgs/Imu Message](https://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Imu.html)
-*Description*: Noisy accelerometer (linear acceleration) and gyroscope (angular velocity) measurements.
+*Message Type*: [sensor_msgs/Imu](https://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Imu.html)
+*Description*: Noisy accelerometer (linear acceleration) and gyroscope (angular velocity) measurements in body-fixed reference frame.
