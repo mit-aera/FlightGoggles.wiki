@@ -94,7 +94,8 @@ Boolean parameter used to enable stereo camera simulation.
 Initial condition of the quadcopter dynamics. Defined as a vector containing position `x y z` (in m) in world frame and the vehicle attitude as quaternion vector `i j k 1`.
 
 `clockscale`  
-Manual scaling of simulation time with regard to wall time.  
+When defined along with `/use_sim_time`, enables manual scaling of simulation time with regard to wall time.
+Set `/use_sim_time` and unset this parameter to enable automatic clock scaling, which will guarantee a nominal 60Hz camera feed regardless of system load.  
 
 `ignore_collisions`  
 Determines whether collisions will reset the simulation.  
