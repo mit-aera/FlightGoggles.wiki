@@ -10,7 +10,7 @@ The camera calibration is published under `/uav/camera/left/camera_info`.
 Since all of our testing involved Ubuntu 16.04 and ROS Kinetic, we do not officially support using Ubuntu 18.04 and ROS Melodic but users have been [able to use FG with ROS Melodic and Ubuntu 18.04](https://github.com/mit-fast/FlightGoggles/issues/30)
 
 **Q. What are the minimum requirements to run FlightGoggles locally?**  
-At the moment, FlightGoggles requires ~`3.4GB` of VRAM and has the same underlying requirements as the [Vulkan rendering API]( https://en.wikipedia.org/wiki/Vulkan_(API) ). 
+At the moment, FlightGoggles requires ~`2.4GB` of VRAM and has the same underlying requirements as the [Vulkan rendering API]( https://en.wikipedia.org/wiki/Vulkan_(API) ). 
 
 **Q. I am having trouble receiving images from FG while using AWS.**   
 Your computer is likely assigned a local IP address behind a NAT. Please follow the instructions from [here](https://answers.ros.org/question/11045/how-to-set-up-vpn-between-ros-machines/) to setup VPN. 
