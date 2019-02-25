@@ -1,6 +1,13 @@
 ## Prerequisites and Testing Setup
 
-### Hardware
+### Minimum Local Hardware Requirements
+
+- A [Vulkan-supported GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) with `>=2.1GB` of VRAM.
+- Native Ubuntu 16.04 installation with ROS Kinetic on `x86/x64`.
+- Virtual machines do not have native access to the GPU and therefore are not supported.
+- `nvidia-docker2` does not currently support the Vulkan API and therefore cannot run the FlightGoggles renderer binary (see workarounds in issue #46). 
+
+### Tested Hardware
 
 We have tested this project on two different setups:
 High end Desktop computer with:
