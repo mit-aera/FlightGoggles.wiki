@@ -1,5 +1,3 @@
-## Prerequisites and Testing Setup
-
 ### Minimum Local Hardware Requirements
 
 - A [Vulkan-supported GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) with `>=2.1GB` of VRAM.
