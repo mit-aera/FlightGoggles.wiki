@@ -1,5 +1,5 @@
 # Quick Start Guide
-[Prerequisites and testing setup](prereqs)
+[Prerequisites and testing setup](Prerequisites-and-Testing-Setup)
 
 [Installing FlightGoggles on Local Machine](installation-local)
 
