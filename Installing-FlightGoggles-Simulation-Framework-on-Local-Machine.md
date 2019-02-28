@@ -1,4 +1,3 @@
-## Installing FlightGoggles Simulation Framework on Local Machine
 
 ```bash
 # Setup catkin workspace
@@ -18,7 +17,7 @@ rosdep install --from-paths src --ignore-src --rosdistro kinetic -y
 # Install external libraries for flightgoggles_ros_bridge
 sudo apt install -y libzmqpp-dev libeigen3-dev
 # Install dependencies for flightgoggles renderer
-sudo apt install -y libvulkan1 mesa-vulkan-drivers vulkan-utils
+sudo apt install -y libvulkan1 vulkan-utils
 # Build nodes
 catkin build
 # Refresh workspace
