@@ -1,3 +1,4 @@
+## Installing FlightGoggles Simulation Framework on Local Machine
 
 ```bash
 # Setup catkin workspace
