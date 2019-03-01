@@ -25,4 +25,4 @@ catkin build
 source ~/.bashrc
 ```
 
-**Note:** For AMD GPUs, `mesa-vulkan-utils` might also need to be installed.
+**Note:** For AMD GPUs, `mesa-vulkan-drivers` might also need to be installed.
