@@ -24,3 +24,5 @@ catkin build
 # Refresh workspace
 source ~/.bashrc
 ```
+
+**Note:** For AMD GPUs, `mesa-vulkan-utils` might also need to be installed.
