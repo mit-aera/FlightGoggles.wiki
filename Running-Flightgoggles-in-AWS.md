@@ -7,7 +7,7 @@ These instructions are derived from [here](https://towardsdatascience.com/how-to
 Start by spinning up an EC2 instance. We recommend the following configuration:
 
 Instance: `p3.2xlarge` or `g3s.xlarge`. `p3.2xlarge` is preferred, but `g3s.xlarge` is usable (has lower framerate).
-Amazon Base Image: `ami-0826e0d47dd8eebf6 ( `https://aws.amazon.com/marketplace/pp/B077GCZ4GR`)
+Amazon Base Image: `ami-0826e0d47dd8eebf6` `https://aws.amazon.com/marketplace/pp/B077GCZ4GR`
 
 Now we need to set up a virtual display. Install Xorg:
 
