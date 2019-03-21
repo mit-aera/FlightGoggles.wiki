@@ -19,8 +19,10 @@ rosdep install --from-paths src --ignore-src --rosdistro kinetic -y
 sudo apt install -y libzmqpp-dev libeigen3-dev
 # Install dependencies for flightgoggles renderer
 sudo apt install -y libvulkan1 vulkan-utils
-# Build nodes
-catkin build
+# Build nodes and download FlightGoggles renderer binary
+catkin build 
+# NOTE: to avoid downloading the FlightGoggles renderer binary, use the following build command:
+# catkin build --cmake-args -DFLIGHTGOGGLES_DOWNLOAD_BINARY=OFF
 # Refresh workspace
 source ~/.bashrc
 ```
