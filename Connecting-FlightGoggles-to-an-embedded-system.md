@@ -17,9 +17,9 @@ You are now ready to start the FlightGoggles hardware-in-the-loop simulation. On
 ```
 # To run example environment with joystick/keyboard teleoperation
 roslaunch flightgoggles teleopExample.launch use_external_renderer:=true
-# To run stereo teleoperation example
+# Stereo teleoperation example. See FAQ for more info on stereo rendering limitations.
 roslaunch flightgoggles stereoTeleopExample.launch use_external_renderer:=true
-# NOTE: 
 # To run core simulation framework without teleoperation
 roslaunch flightgoggles core.launch use_external_renderer:=true
 ``` 
+
