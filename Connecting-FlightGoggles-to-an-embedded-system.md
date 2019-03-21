@@ -14,7 +14,7 @@ FlightGoggles is capable of providing hardware-in-the-loop simulation capabiliti
 
 You are now ready to start the FlightGoggles hardware-in-the-loop simulation. On the embedded system, you can now start the simulation using any of the following commands:
 
-```
+```bash
 # To run example environment with joystick/keyboard teleoperation
 roslaunch flightgoggles teleopExample.launch use_external_renderer:=true
 # Stereo teleoperation example. See FAQ for more info on stereo rendering limitations.
