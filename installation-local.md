@@ -18,7 +18,7 @@ rosdep install --from-paths src --ignore-src --rosdistro kinetic -y
 # Install external libraries for flightgoggles_ros_bridge
 sudo apt install -y libzmqpp-dev libeigen3-dev
 # Install dependencies for flightgoggles renderer
-sudo apt install -y libvulkan1 vulkan-utils
+sudo apt install -y libvulkan1 vulkan-utils gdb
 # Build nodes and download FlightGoggles renderer binary
 catkin build 
 # NOTE: to avoid downloading the FlightGoggles renderer binary, use the following build command:
