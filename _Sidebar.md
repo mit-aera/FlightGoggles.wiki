@@ -1,4 +1,6 @@
 # Quick Start Guide
+[Unity3D Usage Guide](Unity3D-Usage_Guide)
+
 [Prerequisites and testing setup](Prerequisites-and-Testing-Setup)
 
 [Installing FlightGoggles on Local Machine](installation-local)
