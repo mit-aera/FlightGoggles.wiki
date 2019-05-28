@@ -9,3 +9,5 @@ To import the environmental assets in the Unity3D editor, we recommend creating 
 In addition to the steps above, clone the [FlightGoggles renderer source code](https://github.com/mit-fast/FlightGogglesRenderer) into the `your_project/Assets` folder in your newly created project. Then copy `your_project/Assets/FlightGogglesRenderer/ProjectSettings` to `your_project/ProjectSettings`.
 
 To run the FlightGoggles simulator, navigate to `your_project/Assets/FlightGogglesRenderer/FlightGoggles/Scenes/Top_Level_Scene.unity` before pressing "Play" in the Unity3D editor. Make sure that the resolution settings in the upper-left corner of the game-window match the [camera resolution settings defined in ROS.](https://github.com/mit-fast/FlightGoggles/blob/master/flightgoggles/config/drone/drone.yaml#L50)
+
+![](images/FG_Resolution_screenshot.PNG)
