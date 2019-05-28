@@ -11,3 +11,5 @@ In addition to the steps above, clone the [FlightGoggles renderer source code](h
 To run the FlightGoggles simulator, navigate to `your_project/Assets/FlightGogglesRenderer/FlightGoggles/Scenes/Top_Level_Scene.unity` before pressing "Play" in the Unity3D editor. Make sure that the resolution settings in the upper-left corner of the game-window match the [camera resolution settings defined in ROS.](https://github.com/mit-fast/FlightGoggles/blob/master/flightgoggles/config/drone/drone.yaml#L50)
 
 ![](images/FG_Resolution_screenshot.PNG)
+
+Once FlightGoggles is running in the Unity3D editor, you can follow [the directions for `external_renderers`](https://github.com/mit-fast/FlightGoggles/wiki/Running-FlightGoggles) in the main FlightGoggles ROS documentation
