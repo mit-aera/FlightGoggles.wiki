@@ -47,6 +47,18 @@ Additive white noise variance of accelerometer measurements in m^2/s^4.
 `gyroscope_variance`  
 Additive white noise variance of gyroscope measurements in rad^2/s^2.  
 
+`accelerometer_biasprocess`  
+Autocorrelation value of the accelerometer bias derivatives in m^2/s^5.
+
+`gyroscope_biasprocess`  
+Autocorrelation value of the gyroscope bias derivatives in rad^2/s^3.
+
+`accelerometer_biasinitvar`  
+Variance of distribution of initial accelerometer bias values in (m/s^2)^2.
+
+`gyroscope_biasinitvar`  
+Variance of distribution of initial gyroscope bias values in (rad/s)^2.
+
 #### /uav/flightgoggles_laser
 `rangefinder_variance`  
 Additive white noise variance of laser rangefinder measurements in m^2.  
@@ -75,6 +87,14 @@ Angular-rate-tracking PID controller gains.
 `int_bound_pitch`  
 `int_bound_yaw`  
 Angular-rate-tracking PID controller integration bounds.  
+
+`vehicle_inertia_xx`  
+`vehicle_inertia_yy`  
+`vehicle_inertia_zz`  
+`moment_arm`  
+`thrust_coefficient`  
+`torque_coefficient`  
+Vehicle parameters as in the PID controller.
 
 #### /uav/flightgoggles_ros_bridge
 `baseline`     
@@ -117,6 +137,9 @@ Moment arm from motor position to vehicle center of gravity in m. This value for
 `motor_time_constant`  
 Time constant used for modeling motor dynamics as first-order lag in s.  
 
+`motor_rotational_inertia`  
+Rotational inertia of motor rotor and propeller (per motor) in kg m^2.
+
 `thrust_coefficient`  
 Propeller thrust coefficient in N/(rad/s)^2.  
 
@@ -126,14 +149,19 @@ Propeller torque coefficient in Nm/(rad/s)^2.
 `drag_coefficient`  
 Vehicle drag coefficient in N/(m/s)^2.  
 
-`angular_process_noise`  
-Autocorrelation value of process noise applied to vehicle angular accelerations in rad^2/s^2.  
+`aeromoment_coefficient_xx`  
+`aeromoment_coefficient_yy`  
+`aeromoment_coefficient_zz`  
+Aerodynamic moment coefficients in Nm/(rad/s)^2
 
-`linear_process_noise`  
-Autocorrelation value of process noise applied to vehicle linear accelerations in m^2/s^3.    
+`moment_process_noise`  
+Autocorrelation value of process noise applied to the vehicle as a moment in (Nm)^2 s.  
 
-`reset_timeout`  
-Simulation timeout after reset during which the dynamics simulation ignores control inputs and remains in initial condition, in s.  
+`force_process_noise`  
+Autocorrelation value of process noise applied to the vehicle as a force in N^2 s.  
 
-`min_arming_thrust`
-Minimum thrust required for drone to arm and takeoff. Currently set to 9.9N.
+`use_ratethrust_controller`  
+Flag to use flight controller that takes angular rates and collective thrust as inputs. The commands should be published to the topic `/uav/input/rateThrust`. Set this flag to false to directly command the individual motor speeds using the topic `/uav/input/motorspeed`.
+
+`use_rungekutta4integrator`  
+Flat to use Runge Kutta 4th order integration. If set to false, explicit Euler integration is used.
