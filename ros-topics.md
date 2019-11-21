@@ -59,7 +59,7 @@ The list below gives an overview of the ROS topics published by the core FlightG
   
 `/uav/collision`  
 *Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)  
-*Description*: Publication on this topic indicates the vehicle is in collision and will reset the dynamics state.  
+*Description*: Publication on this topic indicates the vehicle is in collision and will reset the dynamics state if the parameter `ignore_collisions` is set to false.  
   
 `/uav/input/land`  
 *Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)  
@@ -68,10 +68,18 @@ The list below gives an overview of the ROS topics published by the core FlightG
 `/uav/input/rateThrust`  
 *Message Type*: [mav_msgs/RateThrust](https://docs.ros.org/kinetic/api/mav_msgs/html/msg/RateThrust.html)  
 *Description*: Angular rate and thrust command inputs for the low-level PID controller. Roll-, pitch-, yaw-rate around body axes, and total (collective) thrust. Only the z-component of the thrust vector is used.   
-  
+
+`/uav/input/motorspeed`  
+*Message Type*: [mav_msgs/Actuators](https://docs.ros.org/kinetic/api/mav_msgs/html/msg/Actuators.html)  
+*Description*: Angular velocity command inputs for each motor in rad/s.
+
 `/uav/input/reset`  
 *Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)  
-*Description*: Not implemented  
+*Description*: Publish a message to this topic to reset vehicle to its initial condition.  
+
+`/uav/input/arm`  
+*Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)  
+*Description*: Publish a message to this topic to arm the vehicle, i.e. start vehicle dynamics simulation.  
   
 `/uav/input/takeoff`  
 *Message Type*: [std_msgs/Empty](https://docs.ros.org/kinetic/api/std_msgs/html/msg/Empty.html)  
@@ -84,4 +92,4 @@ The list below gives an overview of the ROS topics published by the core FlightG
 `/uav/sensors/downward_laser_rangefinder`  
 *Message Type*: [sensor_msgs/Range](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Range.html)  
 *Description*: Noisy downward facing range measurement in the body-fixed reference frame.
-  
+ 
