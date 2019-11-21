@@ -25,9 +25,11 @@ As an explanation for the current restriction, FlightGoggles uses the GPU backbu
 
 ### Is there an easy way to reset the simulation to its intial state without having to restart FlightGoggles?
 
-Yes, you can reset the dynamics by publishing an empty message `std_msgs/Empty` to the ropic `/uav/collision`. E.g. from a terminal using the command:
-`rostopic pub /uav/collision std_msgs/Empty`
-Note that there is a timeout after each reset, during which the drone cannot go to armed state (similar to when the simulation is initialized and no thrust commands have been given yet). The timeout is set to 0.1 seconds by default, but you can change this in `src/FlightGoggles/flightgoggles/config/drone/drone.yaml` where the parameter is listed as `reset_timeout`.
+Yes, you can reset the dynamics by publishing an empty message `std_msgs/Empty` to the ropic `/uav/input/reset`, e.g. from a terminal using the command: `rostopic pub /uav/input/reset std_msgs/Empty`.
+
+### Why is the vehicle not moving?
+
+In order to start the dynamics simulation, the vehicle must be armed by publishing an empty message `std_msgs/Empty` to the ropic `/uav/input/arm`, e.g. from a terminal using the command: `rostopic pub /uav/input/arm std_msgs/Empty`.
 
 ### FlightGoggles crashes on startup or on scene load.
 
