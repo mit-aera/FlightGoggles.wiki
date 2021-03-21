@@ -1,6 +1,6 @@
 ## Downloading _Abandoned Warehouse_ environment assets
 
-The Unity3D environment asset bundle can be downloaded from [here (9.4GB download).](https://d34kgw45d3q5oc.cloudfront.net/Public/FlightGoggles/UnityAssets/FlightGoggles_Abandoned_Warehouse_Environment_v2.0.5.unitypackage)
+The Unity3D environment asset bundle can be downloaded from [here (9.4GB download).](https://drive.google.com/file/d/17J2oX3XW6t_fMLmjp7ntsA9Ew8PTK3rZ/view?usp=sharing)
 
 To import the environmental assets in the Unity3D editor, we recommend creating a new High Definition Render Pipeline project with Unity3D version `2018.3.14f1` using the "Creating an HDRP Project" section of [this Unity3D guide](https://github.com/Unity-Technologies/ScriptableRenderPipeline/wiki/Getting-started-with-HDRP#creating-an-hdrp-project). Once the project has been created, you can import the environment assets by dragging the `.unitypackage` file into the editor.   
 
