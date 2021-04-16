@@ -1,17 +1,11 @@
 ## Running FlightGoggles Simulation Framework on Local Machine
 
-```bash
-# To run example environment with joystick/keyboard teleoperation
-roslaunch flightgoggles teleopExample.launch
-# To run core simulation framework without teleoperation
-roslaunch flightgoggles core.launch
-```
-
-**NOTE:** The FlightGoggles beta might take up to 30 seconds to load. In the development build, asset loading to the GPU has not yet been optimized. If you'd like to keep the FlightGoggles render alive between tests to avoid waiting for the renderer to load, you can run the following:
 
 ```bash
 # In terminal 1, leave the following running:
-rosrun flightgoggles FlightGoggles.x86_64
+# Change directory to the path where you extracted the binary
+cd path-to-binary
+./FlightGoggles.x86_64
 
 # In terminal 2, you can run and exit various launch files with the use_external_renderer flag.
 # To run example environment with joystick/keyboard teleoperation
