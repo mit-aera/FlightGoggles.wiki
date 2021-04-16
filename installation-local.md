@@ -1,5 +1,9 @@
 ## Installing FlightGoggles Simulation Framework on Local Machine
 
+## Installing the binary
+Download the latest binary from [Releases](https://github.com/mit-fast/FlightGoggles/releases) and extract the files. 
+
+## Installing the client
 ```bash
 # Setup catkin workspace
 mkdir -p ~/catkin_ws/src
@@ -20,9 +24,8 @@ sudo apt install -y libzmqpp-dev libeigen3-dev
 # Install dependencies for flightgoggles renderer
 sudo apt install -y libvulkan1 vulkan-utils gdb
 # Build nodes and download FlightGoggles renderer binary
-catkin build 
 # NOTE: to avoid downloading the FlightGoggles renderer binary, use the following build command:
-# catkin build --cmake-args -DFLIGHTGOGGLES_DOWNLOAD_BINARY=OFF
+catkin build --cmake-args -DFLIGHTGOGGLES_DOWNLOAD_BINARY=OFF
 # Refresh workspace
 source ~/.bashrc
 ```
